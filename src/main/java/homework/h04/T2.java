@@ -4,13 +4,9 @@ package homework.h04;
 // https://leetcode.com/problems/integer-to-roman/
 public class T2 {
   public int romanToInt(String s) {
-
     int ans = 0;
-
     for (int i = 0; i < s.length(); i++) {
-
       int num = 0;
-
       if ((i) == 'I') {
         num = 1;
       } else if (s.charAt(i) == 'V') {
@@ -26,10 +22,8 @@ public class T2 {
       } else if (s.charAt(i) == 'M') {
         num = 1000;
       }
-
       if (i + 1 < s.length()) {
         int next = 0;
-
         if (s.charAt(i + 1) == 'I') {
           next = 1;
         } else if (s.charAt(i + 1) == 'V') {
@@ -45,7 +39,6 @@ public class T2 {
         } else if (s.charAt(i + 1) == 'M') {
           next = 1000;
         }
-
         if (num < next) {
           ans = ans - num;
         } else {
@@ -55,7 +48,6 @@ public class T2 {
         ans = ans + num;
       }
     }
-
     return ans;
   }
 }

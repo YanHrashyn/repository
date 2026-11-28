@@ -6,7 +6,6 @@ public class T1 {
   public int romanToInt(String s) {
     int n = s.length();
     int[] nums = new int[n];
-
     for (int i = 0; i < n; i++) {
       char c = s.charAt(i);
       if (c == 'I') nums[i] = 1;
@@ -17,7 +16,6 @@ public class T1 {
       else if (c == 'D') nums[i] = 500;
       else if (c == 'M') nums[i] = 1000;
     }
-
     int sum = 0;
     for (int i = 0; i < n - 1; i++) {
       if (nums[i] < nums[i + 1]) {
@@ -26,7 +24,6 @@ public class T1 {
         sum += nums[i];
       }
     }
-
     return sum + nums[n - 1];
   }
 }
